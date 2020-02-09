@@ -2,6 +2,8 @@ FFmpeg is required for this plugin to work.
 Note that not al precompiled FFmpeg binaries have support for audio!
 The Raspberry pi section contains the script needed to build a version that has support for audio!
 
+If your FFmpeg does not support audio make sure to disable the audio in the video configuration! Otherwise FFmpeg will crash!
+
 # Mac OS (X64-86)
 install via homebrew: `brew install ffmpeg`
 
