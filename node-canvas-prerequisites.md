@@ -4,11 +4,11 @@ Newer node versions or exotic combinations of node on ARM don't have prebuilt bi
 The plugin installation process will automatically try to build node-canvas if not prebuilt binary can be found.
 However this requires some dependencies which need to be present before installing this plugin.
 
-Mac OS: 
-Install using Homebrew
-`brew install pkg-config cairo pango libpng jpeg giflib librsvg`
+# Mac OS: 
+Install via hombrew `brew install pkg-config cairo pango libpng jpeg giflib librsvg`
 
-Raspberry pi/raspbian/ubuntu/debian:
+# Raspberry pi/raspbian/ubuntu/debian:
 `sudo apt-get install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev`
 
-Other OSes, see the compilation section on the [node-canvas github](https://github.com/Automattic/node-canvas).
+## Other OSes:
+See the compilation section on the [node-canvas github](https://github.com/Automattic/node-canvas).
