@@ -4,7 +4,7 @@
   - default hoobs ssh login: hoobs/hoobsadmin
   - sudo apt-get install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev
 * made and installed ffmpeg:
-  - TODO: LINK TO FFMPEG WIKI
+  - https://github.com/beele/homebridge-unifi-protect-camera-motion/wiki/Installing-FFmpeg
 * Opened the Hoobs web interface
 * Installed the plugin by searching for it in the plugin section
 * Set the correct config in the Hoobs UI
