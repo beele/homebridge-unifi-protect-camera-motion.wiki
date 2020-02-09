@@ -1,4 +1,4 @@
-* Hoobs zip (latest version) to SD card via [Etcher](https://www.balena.io/etcher/)
+* Hoobs zip ([latest version](https://github.com/hoobs-org/HOOBS/releases)) to SD card via [Etcher](https://www.balena.io/etcher/)
 * Booted pi and set up wireless connection via the Hoobs hotspot (or via ethernet)
 * SSH'ed into the pi and installed the node-canvas dependencies manually:
   - default hoobs ssh login: hoobs/hoobsadmin
