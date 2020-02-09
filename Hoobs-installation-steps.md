@@ -8,4 +8,4 @@
 * Opened the Hoobs web interface
 * Installed the plugin by searching for it in the plugin section
 * Set the correct config in the Hoobs UI
-* Checked the log ==> fully working
+* Check the log ==> fully working
