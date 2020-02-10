@@ -1,7 +1,7 @@
 This plugin uses [node-canvas](https://github.com/Automattic/node-canvas).
 Newer node versions or exotic combinations of node on ARM don't have prebuilt binaries available.
 
-The plugin installation process will automatically try to build node-canvas if not prebuilt binary can be found.
+The plugin installation process will automatically try to build node-canvas if a prebuilt binary cannot be found.
 However this requires some dependencies which need to be present before installing this plugin.
 
 # Mac OS: 
