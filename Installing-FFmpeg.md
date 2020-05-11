@@ -8,7 +8,9 @@ If your FFmpeg does not support audio make sure to disable the audio in the vide
 install via homebrew: `brew install ffmpeg`
 
 # Raspberry pi/other dev boards (ARM)
-compile ffmpeg and install it on the device:
+The new official Homebridge Raspberry Pi image comes with a precomiled FFmpeg with audio support, I suggest using that!
+
+Compile ffmpeg and install it on the device:
 ```
 #!/bin/bash
 
