@@ -1,3 +1,6 @@
+The latest version of this plugin uses homebridge-camera-ffmpeg v1.0.0 which comes with a precompiled ffmpeg that support all the needed things (omx/aac-audio/...)
+
+If you want a custom installation of ffmpeg please continue down below:
 FFmpeg is required for this plugin to work.
 Note that not al precompiled FFmpeg binaries have support for audio!
 The Raspberry pi section contains the script needed to build a version that has support for audio!
