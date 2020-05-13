@@ -10,4 +10,5 @@ Make sure you have the required dependencies for node gyp to perform a fallback 
 * Windows:
   - `npm install --global --production windows-build-tools --vs2015`
 
-After installing these on your respective operating system try installing the plugin again
+After installing these on your respective operating system try installing the plugin again.  
+If you are still having issues? Open a ticket an attach the full install log along with your system information (os/node version/cpu-architecture/...) 
